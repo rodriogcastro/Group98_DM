@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.0
+numpy
+plotly
+matplotlib
+seaborn
+scipy
+scikit-learn
+ipython
+notebook
+reportlab
